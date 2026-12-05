@@ -1,0 +1,13 @@
+Profile,Protocol,Handshake (ms),Delivery (%),Goodput (KB/s),p50 RTT (ms),p99 RTT (ms),Max Stall (ms),Wire Pkts,Wire Overhead (x)
+clean,TCP (Kernel),20.77,100.0,6.11,20.41,21.05,21.23,363,1.86
+clean,Custom RUDP (2-Way),20.56,100.0,6.08,20.48,21.85,22.18,358,1.66
+clean,Raw UDP,0.0,100.0,6.1,20.46,20.81,20.93,357,1.51
+wifi_light,TCP (Kernel),56.49,100.0,2.08,50.35,327.71,360.83,420,2.12
+wifi_light,Custom RUDP (2-Way),46.05,100.0,1.18,49.96,1074.43,1087.21,399,1.86
+wifi_light,Raw UDP,0.0,96.5,2.29,50.71,59.21,60.24,364,1.6
+mobile_lossy,TCP (Kernel),76.08,100.0,1.02,120.12,190.72,493.41,402,2.05
+mobile_lossy,Custom RUDP (2-Way),126.08,100.0,0.86,124.48,1146.71,1175.73,391,1.82
+mobile_lossy,Raw UDP,0.0,40.0,0.47,98.9,143.7,148.74,392,4.15
+congested_burst,TCP (Kernel),198.85,100.0,0.62,199.49,233.47,603.74,408,2.08
+congested_burst,Custom RUDP (2-Way),1221.54,100.0,0.57,201.67,1230.14,1243.37,397,1.84
+congested_burst,Raw UDP,0.0,5.5,0.05,189.33,201.82,202.05,388,29.85
